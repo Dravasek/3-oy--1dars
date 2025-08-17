@@ -1,0 +1,19 @@
+.mars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 48px;
+    height: 140px;
+
+ 
+}
+
+.mars-nav{
+       box-shadow: 1px 2px 5px #DEDBDB;
+}
+
+.mars-krish{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}

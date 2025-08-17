@@ -1,0 +1,21 @@
+@import url('./css/mars.css');  
+@import url('./css/card.css');
+@import url('./css/spacega-kirish.css');
+@import url('./css/code.css');
+@import url('./css/id.css');
+@import url('./css/QR-code.css');
+@import url('./css/end.css');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    max-width: 100%;
+    width: 85%;
+    margin: 0 auto;
+}

@@ -1,0 +1,28 @@
+.card{
+    width: 650px;
+    height: 786px;
+    margin:  46px auto;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    gap: 60px;
+    border-radius: 50px;
+    border: 1px solid #DEDBDB;
+    padding-left: 65px;
+}
+
+.card-img{
+    display: flex;
+    padding-top: 66px;
+
+    
+}
+
+
+
+
+.card-right{
+    display: flex;
+    gap: 10PX;
+    padding-left: 150px;
+}

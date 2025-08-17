@@ -1,0 +1,14 @@
+.end-btn{
+    width: 202px;
+    height: 67px;
+    background-color: #F69E86;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-left: 300px;
+}
